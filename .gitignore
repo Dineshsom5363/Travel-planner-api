@@ -1,18 +1,14 @@
-# Python
-__pycache__/
-*.py[cod]
-
-# Virtual Environment
-venv/
+# Virtual environment
 .venv/
+.venv-1/
+venv/
 env/
 
-# Node
-node_modules/
-dist/
-build/
+# Python
+__pycache__/
+*.pyc
 
-# Environment files
+# Environment variables
 .env
 
 # Database
@@ -21,6 +17,6 @@ build/
 # VS Code
 .vscode/
 
-# OS
-.DS_Store
-Thumbs.db
+# Frontend
+node_modules/
+Frontend/dist/
